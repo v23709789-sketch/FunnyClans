@@ -1,0 +1,85 @@
+menu-title: '&8Главное Меню Клана'
+size: 45
+items:
+  clan_storage_button:
+    item:
+      material: CHEST
+      display-name: '&#FF1818Склад Клана'
+      lore:
+        - '&7Нажмите, чтобы открыть склад клана.'
+        - '&7Пкм Лкм: &fОткрыть'
+      slot: 20
+    action:
+      requires-permission: true
+      permission: funnyclans.clan.menu.storage
+      type: open_menu
+      value: storage
+  clan_pvp_button:
+    item:
+      material: IRON_SWORD
+      display-name: '&#FF1818PvP Настройки'
+      lore:
+        - '&7Нажмите, чтобы настроить PvP клана.'
+      slot: 31
+    action:
+      type: run_command
+      value: clan pvp
+      requires-permission: true
+      permission: funnyclans.clan.pvp
+  clan_level_button:
+    item:
+      material: LIME_DYE
+      display-name: '&#FF1818Цвет брони'
+      lore:
+        - '&7Установить цвет брони союзникам.'
+        - '&7Пкм Лкм: &fОткрыть'
+      slot: 24
+    action:
+      requires-permission: true
+      permission: funnyclans.clan.menu.glow
+      type: open_menu
+      value: glow
+  clan_info:
+    item:
+      material: PAPER
+      display-name: '&#FF1818Информация о Клане'
+      lore:
+        - '&7Просмотр информации.'
+        - '&7Пкм Лкм: &fОткрыть'
+      slot: 13
+    action:
+      type: open_menu
+      value: clan-info
+
+  close_button:
+    item:
+      material: BARRIER
+      display-name: '&#FF1818Закрыть'
+      lore:
+        - '&7Нажмите, чтобы закрыть меню.'
+      slot: 40
+    action:
+      type: close_inventory
+
+  dekor:
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 27
+      - 35
+      - 36
+      - 37
+      - 43
+      - 44
+    material: RED_STAINED_GLASS_PANE
+    display_name: '&#FF1818&lғᴜɴɴʏᴄᴜʙᴇ'
+  dekor1:
+    slots:
+      - 18
+      - 26
+    material: CHAIN
+    display_name: '&#FF1818&lғᴜɴɴʏᴄᴜʙᴇ'

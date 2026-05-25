@@ -1,0 +1,134 @@
+menu-title: '&8Настройка подсветки брони'
+size: 45
+items:
+  red_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&cКрасный'
+      lore:
+        - '&7Выберите красный цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 10
+    action:
+      type: set_glow_color
+      value: RED
+  blue_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&9Синий'
+      lore:
+        - '&7Выберите синий цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 11
+    action:
+      type: set_glow_color
+      value: BLUE
+  green_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&aЗеленый'
+      lore:
+        - '&7Выберите зеленый цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 12
+    action:
+      type: set_glow_color
+      value: GREEN
+  yellow_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&eЖелтый'
+      lore:
+        - '&7Выберите желтый цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 13
+    action:
+      type: set_glow_color
+      value: YELLOW
+  purple_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&5Фиолетовый'
+      lore:
+        - '&7Выберите фиолетовый цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 14
+    action:
+      type: set_glow_color
+      value: PURPLE
+  orange_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&6Оранжевый'
+      lore:
+        - '&7Выберите оранжевый цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 15
+    action:
+      type: set_glow_color
+      value: ORANGE
+  white_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&fБелый'
+      lore:
+        - '&7Выберите белый цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 16
+    action:
+      type: set_glow_color
+      value: WHITE
+  black_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&8Черный'
+      lore:
+        - '&7Выберите черный цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 21
+    action:
+      type: set_glow_color
+      value: BLACK
+  pink_glow:
+    item:
+      material: LEATHER_CHESTPLATE
+      display-name: '&dРозовый'
+      lore:
+        - '&7Выберите розовый цвет подсветки.'
+        - ''
+        - '&aНажмите, чтобы выбрать.'
+      slot: 23
+    action:
+      type: set_glow_color
+      value: FUCHSIA
+  close_button:
+    item:
+      material: BARRIER
+      display-name: '&cОбратно'
+      lore:
+        - '&7Нажмите, чтобы закрыть меню'
+      slot: 40
+    action:
+      type: open_menu
+      value: menu
+  dekor4ik:
+    slots:
+      - 36
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+      - 44
+      - 45
+    material: RED_STAINED_GLASS_PANE
+    display_name: '&#FF1818&lғᴜɴɴʏᴄᴜʙᴇ'

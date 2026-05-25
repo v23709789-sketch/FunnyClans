@@ -1,0 +1,230 @@
+# Сообщения плагина FunnyClans
+#
+# ──────────────────────────────────────────────────────────────
+#  ОСНОВНЫЕ НАСТРОЙКИ И ПРЕФИКСЫ
+# ──────────────────────────────────────────────────────────────
+
+prefix: '&#FF1818&lFunnyCube: '
+no-clan: '&fНет'
+
+# ──────────────────────────────────────────────────────────────
+#  СООБЩЕНИЯ ОБ ОШИБКАХ И ПРЕДУПРЕЖДЕНИЯХ
+# ──────────────────────────────────────────────────────────────
+
+invalid-number: '&#FF1818{number} &fне является допустимым числом.'
+player-not-found: '&fИгрок &#FF1818{player} &fне найден.'
+not-a-player: '&fЭта команда может быть выполнена только игроком.'
+clan-delete-confirm: '&#FF1818⚠ &fВы уверены что хотите удалить клан &#FF1818{clan}?'
+invalid-argument: '&fНеверный аргумент.'
+no-permission: '&fУ вас нет прав для выполнения этой команды.'
+reload-no-permission: '&cУ вас нет прав для перезагрузки плагина.'
+you-are-not-in-clan: '&fВы не состоите в клане.'
+not-in-a-clan: '&fВы не состоите в клане.'
+player-not-in-clan: '&fИгрок &#FF1818{player} &fне состоит в вашем клане.'
+not-clan-leader: '&fВы не являетесь лидером клана.'
+clan-not-found: '&fКлан &#FF1818{clan} &fне найден.'
+clan-top-no-clans-found: '&fНа сервере пока нет кланов.'
+clan-list-no-clans: '&#FF1818На сервер нет кланов'
+clan-delete-permission-denied: '&fУ вас нет прав для удаления этого клана.'
+clan-delete-no-confirmation: '&fВы не инициировали удаление клана.'
+clan-invite-already-invited: '&fИгрок &#FF1818{player} &fуже приглашен в клан.'
+clan-invite-already-in-clan: '&fИгрок уже состоит в клане.'
+clan-invite-self: '&fВы не можете пригласить себя в клан.'
+clan-invite-invalid-args: '&fИспользуйте: &#FF1818/clan invite <игрок>'
+clan-accept-no-invitation: '&fУ вас нет приглашения в клан &#FF1818{clan}&f.'
+clan-accept-clan-full: '&fКлан &#FF1818{clan} &fдостиг максимального количества участников.'
+clan-leave-owner: '&#FF1818⚠ &fЛидер клана не может покинуть его. Передайте лидерство другому участнику или распустите клан.'
+clan-leave-failed: '&#FF1818❌ &fНе удалось покинуть клан.'
+clan-kick-no-player-specified: '&#FF1818⚠ Укажите имя игрока, которого необходимо исключить из клана.'
+clan-kick-not-member: '&fИгрок &#FF1818{player} &fне является членом вашего клана'
+clan-kick-owner: '&#FF1818⚠ &fВы не можете выгнать лидера клана.'
+clan-kick-player-not-found: '&#FF1818⚠ &fИгрок &#FF1818{player} &fне найден.'
+clan-kick-player-not-in-clan: '&#FF1818⚠ &fИгрок &#FF1818{player} &fне состоит в вашем клане.'
+clan-kick-leader: '&#FF1818⚠ &fВы не можете выгнать лидера клана.'
+clan-kick-failed: '&#FF1818❌ &fНе удалось выгнать &#FF1818{player} &fиз клана.'
+rank-self: '&#FF1818⚖ &fВы не можете менять свой собственный ранг.'
+rank-owner: '&#FF1818⚖ &fВы не можете менять ранг владельца клана.'
+rank-invalid: '&#FF1818⚖ &fНедопустимый ранг: &#FF1818{rank}&f.'
+rank-permission-error: '&#FF1818⚖ &fУ вас нет прав для изменения этого ранга.'
+clan-rank-invalid-args: '&#FF1818⚖ &fИспользуйте: &#FF1818/clan rank <игрок> <ранг>'
+not-enough-money: '&#FF1818💰 &fУ вас недостаточно средств.'
+economy-not-found: '&#FF1818💰 &fСистема экономики не найдена! Установите Vault и плагин экономики.'
+clan-invest-no-amount-specified: '&#FF1818💰 Укажите сумму для инвестирования в клан.'
+clan-invest-invalid-amount: '&#FF1818💰 Укажите корректную сумму для инвестирования. ''{amount}'' не является числом.'
+clan-invest-zero-amount: '&f💰 Сумма для внесения должна быть больше нуля.'
+clan-invest-not-enough-money: '&f💰 У вас недостаточно средств.'
+clan-invest-max-capacity-exceeded: '&#FF1818💰 &fВы не можете внести &#FF1818{amount} &f, потому что это превысит максимальную емкость клана (&#FF1818{max_capacity}&f).'
+clan-withdraw-no-amount-specified: '&#FF1818💰 Укажите сумму для вывода из клана.'
+clan-withdraw-invalid-amount: '&#FF1818💰 Укажите корректную сумму для вывода. ''{amount}'' не является числом.'
+clan-withdraw-zero-amount: '&#FF1818💰 &fСумма для вывода должна быть больше нуля.'
+clan-withdraw-not-enough-money: '&#FF1818💰 &fВ казне клана недостаточно средств.'
+clan-withdraw-not-enough-funds: '&#FF1818💰 На балансе клана недостаточно средств для снятия.'
+clan-pvp-already-enabled: '&#FF1818⚔ &fPvP &fмежду союзниками уже включено.'
+clan-pvp-already-disabled: '&#FF1818🛡 &fPvP &fмежду союзниками уже выключено.'
+clan-base-too-many: '&#FF1818📍 &fКлан &#FF1818{clan} &fдостиг максимального количества баз.'
+clan-base-not-found: '&#FF1818📍 &fБаза не найдена.'
+clan-base-delete-not-found: '&#FF1818📍 &fБаза &#FF1818{base} &fне найдена в клане &#FF1818{clan}!'
+clan-base-not-set: '&#FF1818📍 &fУ вашего клана пока нет установленных баз.'
+glow-already-enabled: '&#FF1818✨ &fПодсветка уже включена!'
+glow-already-disabled: '&#FF1818✨ &fПодсветка уже выключена!'
+glow-invalid-argument: '&#FF1818✨ &fИспользуйте: &#FF1818/clan glow [вкл/выкл] &fили просто &#FF1818/clan glow для меню'
+clan-max-level-reached: '&#FF1818📈 &fВаш клан достиг максимального уровня! Дальнейшее улучшение невозможно.'
+not-enough-points: '&#FF1818📈 &fНедостаточно очков для повышения уровня клана. Требуется &#FF1818{points} очков.'
+clan-not-enough-points-upgrade: '&cНедостаточно очков для повышения уровня! Нужно: {required}, у вас: {current}'
+storage-slot-locked: '&#FF1818🔒 &fЭтот слот заблокирован! Улучшите уровень клана, чтобы разблокировать его.'
+menu-not-found: '&#FF1818📱 Меню ''{menu}'' не найдено!'
+clan-chat-no-message: '&#FF1818💬 &fПожалуйста, введите сообщение для отправки в клановый чат.'
+clan-max-members-reached: '&#FF1818👥 &fКлан достиг максимального количества участников для текущего уровня &#FF1818({max_members}). &fПовысьте уровень клана, чтобы добавить больше участников.'
+
+# ──────────────────────────────────────────────────────────────
+#  СООБЩЕНИЯ УСПЕШНЫХ ОПЕРАЦИЙ
+# ──────────────────────────────────────────────────────────────
+
+reload-success: '&aПлагин FunnyClans успешно перезагружен.'
+clan-create-success: '&#FF1818✨ &fКлан &#FF1818{clan} &fуспешно создан!'
+clan-create-success-with-cost: '&#FF1818✨ &fКлан &#FF1818{clan} &fуспешно создан! Стоимость создания: &#FF1818{cost} {currency}'
+clan-delete-confirm-required: '&#FF1818⚠ &fДля удаления клана, пожалуйста, подтвердите действие командой &#FF1818/clan confirmdelete.'
+clan-delete-success: '&#FF1818🗑 &fКлан успешно удален.'
+clan-delete-cancelled: '&#FF1818✅ &fУдаление клана &#FF1818{clan} &fотменено.'
+clan-invite-success-sender: '&#FF1818📨 &fВы пригласили игрока &#FF1818{player} &fв клан &#FF1818{clan}&a.'
+clan-invite-success-receiver: '&#FF1818📨 &fВас пригласили в клан &#FF1818{clan} &fот игрока &#FF1818{player}. &fИспользуйте &#FF1818/clan accept {clan} &fдля принятия.'
+clan-invite-declined: '&#FF1818❌ &fВы отклонили приглашение в клан &#FF1818{clan}&a.'
+clan-accept-success: '&#FF1818✅ &fВы вступили в клан!'
+clan-leave-success: '&#FF1818🚪 &fВы успешно покинули клан.'
+clan-kick-success: '&#FF1818👢 &fВы выгнали &#FF1818{player} &fиз клана.'
+rank-success: '&#FF1818⚖ &fИгрок &#FF1818{player} &fтеперь &#FF1818{rank} &fв клане &#FF1818{clan}&f.'
+clan-invest-success: '&#FF1818💰 &fВы успешно инвестировали &#FF1818{amount} в клан. &fБаланс клана: &#FF1818{balance}.'
+clan-deposit-success: '&#FF1818💰 &fВы внесли &#FF1818{amount} монет &fв клан &#FF1818{clan}&f.'
+clan-withdraw-success: '&#FF1818💰 &fВы вывели &#FF1818{amount} &fиз клана.'
+clan-pvp-enabled: '&#FF1818⚔ &fPvP &fмежду союзниками включено для клана &#FF1818{clan}&f.'
+clan-pvp-disabled: '&#FF1818🛡 &fPvP &fмежду союзниками выключено для клана &#FF1818{clan}&f.'
+clan-setbase-success: '&#FF1818📍 &fБаза &#FF1818{base} &fуспешно установлена для клана &#FF1818{clan}!'
+clan-base-delete-success: '&#FF1818📍 &fБаза &#FF1818{base} &fуспешно удалена из клана &#FF1818{clan}!'
+teleported-to-base: '&#FF1818📍 &fВы телепортировались на базу &#FF1818{base}!'
+glow-enabled: '&#FF1818✨ &fПодсветка брони включена! Цвет: {color}'
+glow-disabled: '&#FF1818✨ &fПодсветка брони выключена. Цвет был: {color}'
+glow-color-set: '&#FF1818✨ &fЦвет свечения клана &#FF1818{color} &fуспешно установлен!'
+clan-level-up: '&#FF1818📈 &fКлан &#FF1818{clan} &fповышен до уровня &#FF1818{level}&a!'
+clan-level-upgraded:
+  - ''
+  - '&#FF1818🎉 &fУровень клана повышен до &#FF1818{level}&f!'
+  - ''
+  - '  &7├─ &f⭐ Уровень: &#FF1818{level}'
+  - '  &7├─ &f👥 Максимум участников: &#FF1818{max_members}'
+  - '  &7├─ &f💰 Лимит баланса: &#FF1818{balance_limit}'
+  - '  &7├─ &f🏠 Баз: &#FF1818{max_bases}'
+  - '  &7├─ &f📦 Слотов хранилища: &#FF1818{storage_slots}'
+  - '  &7└─ &f💎 Потрачено очков: &#FF1818{cost}'
+  - ''
+
+# ──────────────────────────────────────────────────────────────
+#  СООБЩЕНИЯ ДЛЯ УЧАСТНИКОВ КЛАНА
+# ──────────────────────────────────────────────────────────────
+
+player-left-clan: '&#FF1818{player} &fпокинул клан &#FF1818{clan}.'
+player-joined-clan: '&#FF1818👥 &fИгрок &#FF1818{player} &fприсоединился к клану &#FF1818{clan}&f.'
+clan-invite-pending: '&#FF1818📨 &fУ вас есть приглашение в клан &#FF1818{clan}&a. Используйте &#FF1818/clan accept {clan} &fдля принятия.'
+player-kicked-clan: '&#FF1818👢 {player} &fбыл выгнан из клана &#FF1818{clan}.'
+clan-kicked: '&#FF1818👢 Вас выгнали из клана.'
+clan-kick-kicked: '&#FF1818👥 &fВас исключили из клана &#FF1818{clan}'
+clan-deletion-initiated: '&fИгрок &#FF1818{player} &fинициировал удаление клана.'
+clan-deletion-cancelled: '&fИгрок &#FF1818{player} &fотменил удаление клана.'
+clan-deleted: '&fКлан &#FF1818{clan} &fбыл удален.'
+storage-disabled: "&cХранилище клана отключено в настройках сервера."
+
+# ──────────────────────────────────────────────────────────────
+#  ИНФОРМАЦИОННЫЕ СООБЩЕНИЯ
+# ──────────────────────────────────────────────────────────────
+
+clan-balance: '&#FF1818💰 &fКлан &#FF1818{clan} &fимеет баланс: &#FF1818{balance} {currency}&f.'
+clan-create-invalid-name-length: '&fНазвание клана должно быть от &#FF18181 &fдо &#FF1818{max_length} &fсимволов.'
+clan-create-already-exists: '&fКлан с названием &#FF1818{clan} &fуже существует.'
+clan-create-invalid-name-symbols: '&#FF1818Название клана ''{clan}'' содержит недопустимые символы. Используйте только буквы, цифры и знаки подчеркивания.'
+clan-delete-already-initiated: '&fВы уже инициировали удаление клана.'
+points-block-break: '&#FF1818💎 &fВы принесли клану &#FF1818{points} &fочков за сломанный блок.'
+points-player-kill: '&#FF1818⚔ &fВы принесли клану &#FF1818{points} &fочков за убийство игрока.'
+clan-points-gained-mob: '&#FF1818🐾 Вы принесли клану &#FF1818{points} &fочков за убийство &#FF1818{mob}.'
+clan-rename-success: '&#FF1818✅ &fКлан переименован с {old_name} &fна {new_name}'
+clan-rename-usage: '&#FF1818Используйте: &f/clan rename <новое_название>'
+
+# ──────────────────────────────────────────────────────────────
+#  МЕНЮ И ИНТЕРФЕЙСЫ
+# ──────────────────────────────────────────────────────────────
+
+inventory-locked-message: '&#FF1818🔒 Заблокировано'
+inventory-locked-level-up: '§7📈 Улучшите уровень клана'
+inventory-locked-unlock: '§7🔓 чтобы разблокировать'
+storage-full: '&#FF1818Хранилище клана заполнено!'
+
+# ──────────────────────────────────────────────────────────────
+#  КОМАНДЫ
+# ──────────────────────────────────────────────────────────────
+
+clan-help-header: '&#FF1818📚 Команды клана:'
+not-in-clan:
+  - '&#FF1818📁 /clan create - &fсоздать клан'
+  - '&#FF1818🏆 /clan top - &fпосмотреть топ кланов'
+  - '&#FF1818✅ /clan accept <Название клана> - &fпринять приглашение в клан'
+  - '&#FF1818📋 /clan list - &fУзнать список кланов'
+in-clan:
+  - '&#FF1818📨 /clan invite <игрок> - &fдобавить игрока в клан'
+  - '&#FF1818👢 /clan kick <игрок> - &fисключить игрока из клана'
+  - '&#FF1818💰 /clan invest <сумма> - &fпополнить баланс клана'
+  - '&#FF1818💰 /clan withdraw <сумма> - &fснять с баланса клана'
+  - '&#FF1818⚔ /clan pvp - &fвключить/выключить PVP-режим'
+  - '&#FF1818🚪 /clan leave - &fпокинуть клан'
+  - '&#FF1818🗑 /clan delete - &fудалить клан'
+  - '&#FF1818📍 /clan base - &fтелепортироваться на базу клана'
+  - '&#FF1818📍 /clan setbase - &fустановить базу клана'
+  - '&#FF1818📍 /clan delbase - &fудалить базу клана'
+  - '&#FF1818🏆 /clan top - &fпосмотреть топ кланов'
+  - '&#FF1818📋 /clan info <клан> - &fпосмотреть информацию о клане'
+  - '&#FF1818📦 /clan storage - &fОткрыть клановое хранилище'
+  - '&#FF1818💬 /clan chat <сообщение> - &fНаписать сообщение для клана'
+  - '&#FF1818📱 /clan menu - &fОткрыть меню клана'
+  - '&#FF1818✨ /clan glow - &fОткрыть меню подсветки'
+
+# ──────────────────────────────────────────────────────────────
+#  ИНФОРМАЦИЯ О КЛАНАХ
+# ──────────────────────────────────────────────────────────────
+
+clan-info:
+  - ''
+  - '&f📊 Информация о клане &f{clan}:'
+  - ''
+  - '  &7├─ &f👑 Создатель: &#FF1818{leader}'
+  - '  &7├─ &f👥 Участники: &b{members_count} &fигроков'
+  - '  &7├─ &f💰 Монеты: &a{balance}'
+  - '  &7├─ &f⚔ PvP: &d{pvp_status}'
+  - '  &7└─ &f📍 База: &#FF1818{base}'
+
+clan-list:
+  - '&a📋 Список всех кланов:'
+  - '{clan_list}'
+  - ''
+
+clan-list-item: '&7  • &f{clan} &7(&a{members_count} &7участников)'
+
+clan-base-list:
+  - '&#FF1818📍 &fБазы клана &#FF1818{clan}'
+  - '&#FF1818═════════════════════════'
+  - '{base_list}'
+  - '&#FF1818═════════════════════════'
+
+clan-base-list-entry: '&7  • &f{base}'
+
+clan-top:
+  - ''
+  - '&f🏆 Топ кланов по {type}:'
+  - ''
+  - '&7🥇 1. &f{clan_1} &7- &a{value_1}'
+  - '&7🥈 2. &f{clan_2} &7- &a{value_2}'
+  - '&7🥉 3. &f{clan_3} &7- &a{value_3}'
+  - '&74. &f{clan_4} &7- &a{value_4}'
+  - '&75. &f{clan_5} &7- &a{value_5}'
+  - '&76. &f{clan_6} &7- &a{value_6}'
+  - '&77. &f{clan_7} &7- &a{value_7}'
+  - '&78. &f{clan_8} &7- &a{value_8}'
+  - '&79. &f{clan_9} &7- &a{value_9}'
+  - '&710. &f{clan_10} &7- &a{value_10}'
+  - ''
