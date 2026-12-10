@@ -1,0 +1,41 @@
+menu-title: '&#FFD600Квесты клана'
+size: 45
+items:
+  close_button:
+    material: ARROW
+    display_name: '&#FFD600«Обратно»'
+    lore:
+      - ''
+      - '&#FFD600▶ &fНажмите, чтобы вернуться в меню'
+      - ''
+    slot: 40
+    action:
+      type: open_menu
+      value: menu
+  dekor:
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 27
+      - 35
+      - 36
+      - 37
+      - 43
+      - 44
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'
+  dekor1:
+    slots:
+      - 18
+      - 26
+    material: CHAIN
+    display_name: '&#FFD600X-Time'
+
+quest-slots:
+  - 21
+  - 22
+  - 23

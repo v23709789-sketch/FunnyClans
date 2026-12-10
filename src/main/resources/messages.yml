@@ -1,0 +1,235 @@
+# Сообщения плагина FunnyClans
+#
+# ──────────────────────────────────────────────────────────────
+#  ОСНОВНЫЕ НАСТРОЙКИ И ПРЕФИКСЫ
+# ──────────────────────────────────────────────────────────────
+
+prefix: '&8[&#FFD600X-Time&8] '
+no-clan: '&fНет'
+
+# ──────────────────────────────────────────────────────────────
+#  СООБЩЕНИЯ ОБ ОШИБКАХ И ПРЕДУПРЕЖДЕНИЯХ
+# ──────────────────────────────────────────────────────────────
+
+invalid-number: '&#FFD600{number} &fне является допустимым числом.'
+player-not-found: '&fИгрок &#FFD600{player} &fне найден.'
+not-a-player: '&fЭта команда может быть выполнена только игроком.'
+clan-delete-confirm: '&#FFD600⚠ &fВы уверены что хотите удалить клан &#FFD600{clan}?'
+invalid-argument: '&fНеверный аргумент.'
+no-permission: '&fУ вас нет прав для выполнения этой команды.'
+reload-no-permission: '&cУ вас нет прав для перезагрузки плагина.'
+you-are-not-in-clan: '&fВы не состоите в клане.'
+not-in-a-clan: '&fВы не состоите в клане.'
+player-not-in-clan: '&fИгрок &#FFD600{player} &fне состоит в вашем клане.'
+not-clan-leader: '&fВы не являетесь лидером клана.'
+clan-not-found: '&fКлан &#FFD600{clan} &fне найден.'
+clan-top-no-clans-found: '&fНа сервере пока нет кланов.'
+clan-list-no-clans: '&#FFD600На сервер нет кланов'
+clan-delete-permission-denied: '&fУ вас нет прав для удаления этого клана.'
+clan-delete-no-confirmation: '&fВы не инициировали удаление клана.'
+clan-invite-already-invited: '&fИгрок &#FFD600{player} &fуже приглашен в клан.'
+clan-invite-already-in-clan: '&fИгрок уже состоит в клане.'
+clan-invite-self: '&fВы не можете пригласить себя в клан.'
+clan-invite-invalid-args: '&fИспользуйте: &#FFD600/clan invite <игрок>'
+clan-accept-no-invitation: '&fУ вас нет приглашения в клан &#FFD600{clan}&f.'
+clan-accept-clan-full: '&fКлан &#FFD600{clan} &fдостиг максимального количества участников.'
+clan-leave-owner: '&#FFD600⚠ &fЛидер клана не может покинуть его. Передайте лидерство другому участнику или распустите клан.'
+clan-leave-failed: '&#FFD600❌ &fНе удалось покинуть клан.'
+clan-kick-no-player-specified: '&#FFD600⚠ Укажите имя игрока, которого необходимо исключить из клана.'
+clan-kick-not-member: '&fИгрок &#FFD600{player} &fне является членом вашего клана'
+clan-kick-owner: '&#FFD600⚠ &fВы не можете выгнать лидера клана.'
+clan-kick-player-not-found: '&#FFD600⚠ &fИгрок &#FFD600{player} &fне найден.'
+clan-kick-player-not-in-clan: '&#FFD600⚠ &fИгрок &#FFD600{player} &fне состоит в вашем клане.'
+clan-kick-leader: '&#FFD600⚠ &fВы не можете выгнать лидера клана.'
+clan-kick-failed: '&#FFD600❌ &fНе удалось выгнать &#FFD600{player} &fиз клана.'
+rank-self: '&#FFD600⚖ &fВы не можете менять свой собственный ранг.'
+rank-owner: '&#FFD600⚖ &fВы не можете менять ранг владельца клана.'
+rank-invalid: '&#FFD600⚖ &fНедопустимый ранг: &#FFD600{rank}&f.'
+rank-permission-error: '&#FFD600⚖ &fУ вас нет прав для изменения этого ранга.'
+clan-rank-invalid-args: '&#FFD600⚖ &fИспользуйте: &#FFD600/clan rank <игрок> <ранг>'
+not-enough-money: '&#FFD600💰 &fУ вас недостаточно средств.'
+economy-not-found: '&#FFD600💰 &fСистема экономики не найдена! Установите Vault и плагин экономики.'
+clan-invest-no-amount-specified: '&#FFD600💰 Укажите сумму для инвестирования в клан.'
+clan-invest-invalid-amount: '&#FFD600💰 Укажите корректную сумму для инвестирования. ''{amount}'' не является числом.'
+clan-invest-zero-amount: '&f💰 Сумма для внесения должна быть больше нуля.'
+clan-invest-not-enough-money: '&f💰 У вас недостаточно средств.'
+clan-invest-max-capacity-exceeded: '&#FFD600💰 &fВы не можете внести &#FFD600{amount} &f, потому что это превысит максимальную емкость клана (&#FFD600{max_capacity}&f).'
+clan-withdraw-no-amount-specified: '&#FFD600💰 Укажите сумму для вывода из клана.'
+clan-withdraw-invalid-amount: '&#FFD600💰 Укажите корректную сумму для вывода. ''{amount}'' не является числом.'
+clan-withdraw-zero-amount: '&#FFD600💰 &fСумма для вывода должна быть больше нуля.'
+clan-withdraw-not-enough-money: '&#FFD600💰 &fВ казне клана недостаточно средств.'
+clan-withdraw-not-enough-funds: '&#FFD600💰 На балансе клана недостаточно средств для снятия.'
+clan-pvp-already-enabled: '&#FFD600⚔ &fPvP &fмежду союзниками уже включено.'
+clan-pvp-already-disabled: '&#FFD600🛡 &fPvP &fмежду союзниками уже выключено.'
+clan-home-too-many: '&#FFD600📍 &fКлан &#FFD600{clan} &fдостиг максимального количества точек баз.'
+clan-home-not-found: '&#FFD600📍 &fТочка дома не найдена.'
+clan-home-not-set: '&#FFD600📍 &fУ вашего клана пока нет точек дома.'
+clan-home-delete-not-found: '&#FFD600📍 &fТочка дома &#FFD600{home} &fне найдена в клане &#FFD600{clan}!'
+clan-home-delete-success: '&#FFD600📍 &fТочка дома &#FFD600{home} &fудалена из клана &#FFD600{clan}!'
+glow-already-enabled: '&#FFD600✨ &fПодсветка уже включена!'
+glow-already-disabled: '&#FFD600✨ &fПодсветка уже выключена!'
+glow-invalid-argument: '&#FFD600✨ &fИспользуйте: &#FFD600/clan glow [вкл/выкл] &fили просто &#FFD600/clan glow для меню'
+clan-max-level-reached: '&#FFD600📈 &fВаш клан достиг максимального уровня! Дальнейшее улучшение невозможно.'
+not-enough-points: '&#FFD600📈 &fНедостаточно очков для повышения уровня клана. Требуется &#FFD600{points} очков.'
+clan-not-enough-points-upgrade: '&cНедостаточно очков для повышения уровня! Нужно: {required}, у вас: {current}'
+storage-slot-locked: '&#FFD600🔒 &fЭтот слот заблокирован! Улучшите уровень клана, чтобы разблокировать его.'
+menu-not-found: '&#FFD600📱 Меню ''{menu}'' не найдено!'
+clan-chat-no-message: '&#FFD600💬 &fПожалуйста, введите сообщение для отправки в клановый чат.'
+clan-max-members-reached: '&#FFD600👥 &fКлан достиг максимального количества участников для текущего уровня &#FFD600({max_members}). &fПовысьте уровень клана, чтобы добавить больше участников.'
+
+# ──────────────────────────────────────────────────────────────
+#  СООБЩЕНИЯ УСПЕШНЫХ ОПЕРАЦИЙ
+# ──────────────────────────────────────────────────────────────
+
+reload-success: '&aПлагин FunnyClans успешно перезагружен.'
+clan-create-success: '&#FFD600✨ &fКлан &#FFD600{clan} &fуспешно создан!'
+clan-create-success-with-cost: '&#FFD600✨ &fКлан &#FFD600{clan} &fуспешно создан! Стоимость создания: &#FFD600{cost} {currency}'
+clan-delete-confirm-required: '&#FFD600⚠ &fДля удаления клана, пожалуйста, подтвердите действие командой &#FFD600/clan confirmdelete.'
+clan-delete-success: '&#FFD600🗑 &fКлан успешно удален.'
+clan-delete-cancelled: '&#FFD600✅ &fУдаление клана &#FFD600{clan} &fотменено.'
+clan-invite-success-sender: '&#FFD600📨 &fВы пригласили игрока &#FFD600{player} &fв клан &#FFD600{clan}&a.'
+clan-invite-success-receiver: '&#FFD600📨 &fВас пригласили в клан &#FFD600{clan} &fот игрока &#FFD600{player}. &fИспользуйте &#FFD600/clan accept {clan} &fдля принятия.'
+clan-invite-declined: '&#FFD600❌ &fВы отклонили приглашение в клан &#FFD600{clan}&a.'
+clan-accept-success: '&#FFD600✅ &fВы вступили в клан!'
+clan-leave-success: '&#FFD600🚪 &fВы успешно покинули клан.'
+clan-kick-success: '&#FFD600👢 &fВы выгнали &#FFD600{player} &fиз клана.'
+rank-success: '&#FFD600⚖ &fИгрок &#FFD600{player} &fтеперь &#FFD600{rank} &fв клане &#FFD600{clan}&f.'
+clan-invest-success: '&#FFD600💰 &fВы успешно инвестировали &#FFD600{amount} в клан. &fБаланс клана: &#FFD600{balance}.'
+clan-deposit-success: '&#FFD600💰 &fВы внесли &#FFD600{amount} монет &fв клан &#FFD600{clan}&f.'
+clan-withdraw-success: '&#FFD600💰 &fВы вывели &#FFD600{amount} &fиз клана.'
+clan-pvp-enabled: '&#FFD600⚔ &fPvP &fмежду союзниками включено для клана &#FFD600{clan}&f.'
+clan-pvp-disabled: '&#FFD600🛡 &fPvP &fмежду союзниками выключено для клана &#FFD600{clan}&f.'
+clan-sethome-success: '&#FFD600📍 &fТочка дома &#FFD600{home} &fустановлена для клана &#FFD600{clan}!'
+teleported-to-home: '&#FFD600📍 &fВы телепортировались на точку дома &#FFD600{home}!'
+glow-enabled: '&#FFD600✨ &fПодсветка брони включена! Цвет: &#FFD600{color}'
+glow-disabled: '&#FFD600✨ &fПодсветка брони выключена. Цвет был: &#FFD600{color}'
+glow-color-set: '&#FFD600✨ &fЦвет свечения клана &#FFD600{color} &fуспешно установлен!'
+clan-level-up: '&#FFD600📈 &fКлан &#FFD600{clan} &fповышен до уровня &#FFD600{level}&a!'
+clan-level-upgraded:
+  - ''
+  - '&#FFD600🎉 &fУровень клана повышен до &#FFD600{level}&f!'
+  - ''
+  - '  &7├─ &f⭐ Уровень: &#FFD600{level}'
+  - '  &7├─ &f👥 Максимум участников: &#FFD600{max_members}'
+  - '  &7├─ &f💰 Лимит баланса: &#FFD600{balance_limit}'
+  - '  &7├─ &f🏠 Точек дома: &#FFD600{max_bases}'
+  - '  &7├─ &f📦 Слотов хранилища: &#FFD600{storage_slots}'
+  - '  &7└─ &f💎 Потрачено очков: &#FFD600{cost}'
+  - ''
+
+# ──────────────────────────────────────────────────────────────
+#  СООБЩЕНИЯ ДЛЯ УЧАСТНИКОВ КЛАНА
+# ──────────────────────────────────────────────────────────────
+
+player-left-clan: '&#FFD600{player} &fпокинул клан &#FFD600{clan}.'
+player-joined-clan: '&#FFD600👥 &fИгрок &#FFD600{player} &fприсоединился к клану &#FFD600{clan}&f.'
+clan-invite-pending: '&#FFD600📨 &fУ вас есть приглашение в клан &#FFD600{clan}&a. Используйте &#FFD600/clan accept {clan} &fдля принятия.'
+player-kicked-clan: '&#FFD600👢 {player} &fбыл выгнан из клана &#FFD600{clan}.'
+clan-kicked: '&#FFD600👢 Вас выгнали из клана.'
+clan-kick-kicked: '&#FFD600👥 &fВас исключили из клана &#FFD600{clan}'
+clan-deletion-initiated: '&fИгрок &#FFD600{player} &fинициировал удаление клана.'
+clan-deletion-cancelled: '&fИгрок &#FFD600{player} &fотменил удаление клана.'
+clan-deleted: '&fКлан &#FFD600{clan} &fбыл удален.'
+storage-disabled: "&cХранилище клана отключено в настройках сервера."
+
+# ──────────────────────────────────────────────────────────────
+#  ИНФОРМАЦИОННЫЕ СООБЩЕНИЯ
+# ──────────────────────────────────────────────────────────────
+
+clan-balance: '&#FFD600💰 &fКлан &#FFD600{clan} &fимеет баланс: &#FFD600{balance} {currency}&f.'
+clan-create-invalid-name-length: '&fНазвание клана должно быть от &#FFD6001 &fдо &#FFD600{max_length} &fсимволов.'
+clan-create-already-exists: '&fКлан с названием &#FFD600{clan} &fуже существует.'
+clan-create-invalid-name-symbols: '&#FFD600Название клана ''{clan}'' содержит недопустимые символы. Используйте только буквы, цифры и знаки подчеркивания.'
+clan-delete-already-initiated: '&fВы уже инициировали удаление клана.'
+points-block-break: '&#FFD600💎 &fВы принесли клану &#FFD600{points} &fочков за сломанный блок.'
+points-player-kill: '&#FFD600⚔ &fВы принесли клану &#FFD600{points} &fочков за убийство игрока.'
+clan-points-gained-mob: '&#FFD600🐾 Вы принесли клану &#FFD600{points} &fочков за убийство &#FFD600{mob}.'
+clan-rename-success: '&#FFD600✅ &fКлан переименован с {old_name} &fна {new_name}'
+clan-rename-usage: '&#FFD600Используйте: &f/clan rename <новое_название>'
+clan-pvp-disabled-actionbar: "&#FFD600⚔ &fPvP между соклановцами выключено!"
+clan-points-give-success: "&#FFD600💎 &fВыдано &#FFD600{points} &fочков клану &#FFD600{clan}&f!"
+clan-points-take-success: "&#FFD600💎 &fЗабрано &#FFD600{points} &fочков у клана &#FFD600{clan}&f!"
+quest-completed: "&#FFD600✅ &fКвест &#FFD600{quest} &fвыполнен! Получено &#FFD600{reward} &fпоинтов!"
+member-glow-set: "&#FFD600✨ &fЦвет подсветки игрока &#FFD600{player} &fизменён на &#FFD600{color}&f!"
+
+# ──────────────────────────────────────────────────────────────
+#  МЕНЮ И ИНТЕРФЕЙСЫ
+# ──────────────────────────────────────────────────────────────
+
+inventory-locked-message: '&#FFD600🔒 Заблокировано'
+inventory-locked-level-up: '§7📈 Улучшите уровень клана'
+inventory-locked-unlock: '§7🔓 чтобы разблокировать'
+storage-full: '&#FFD600Хранилище клана заполнено!'
+
+# ──────────────────────────────────────────────────────────────
+#  КОМАНДЫ
+# ──────────────────────────────────────────────────────────────
+
+clan-help-header: '&#FFD600📚 Команды клана:'
+not-in-clan:
+  - '&#FFD600📁 /clan create - &fсоздать клан'
+  - '&#FFD600🏆 /clan top - &fпосмотреть топ кланов'
+  - '&#FFD600✅ /clan accept <Название клана> - &fпринять приглашение в клан'
+  - '&#FFD600📋 /clan list - &fУзнать список кланов'
+in-clan:
+  - '&#FFD600📨 /clan invite <игрок> - &fдобавить игрока в клан'
+  - '&#FFD600👢 /clan kick <игрок> - &fисключить игрока из клана'
+  - '&#FFD600💰 /clan invest <сумма> - &fпополнить баланс клана'
+  - '&#FFD600💰 /clan withdraw <сумма> - &fснять с баланса клана'
+  - '&#FFD600⚔ /clan pvp - &fвключить/выключить PVP-режим'
+  - '&#FFD600🚪 /clan leave - &fпокинуть клан'
+  - '&#FFD600🗑 /clan delete - &fудалить клан'
+  - '&#FFD600📍 /clan home - &fтелепортироваться на клановый дом'
+  - '&#FFD600📍 /clan sethome - &fустановить клановый дом'
+  - '&#FFD600📍 /clan delhome - &fудалить клановый дом'
+  - '&#FFD600🏆 /clan top - &fпосмотреть топ кланов'
+  - '&#FFD600📋 /clan info <клан> - &fпосмотреть информацию о клане'
+  - '&#FFD600📦 /clan storage - &fОткрыть клановое хранилище'
+  - '&#FFD600💬 /clan chat <сообщение> - &fНаписать сообщение для клана'
+  - '&#FFD600📱 /clan menu - &fОткрыть меню клана'
+  - '&#FFD600✨ /clan glow - &fОткрыть меню подсветки'
+
+# ──────────────────────────────────────────────────────────────
+#  ИНФОРМАЦИЯ О КЛАНАХ
+# ──────────────────────────────────────────────────────────────
+
+clan-info:
+  - ''
+  - '&f📊 Информация о клане &f{clan}:'
+  - ''
+  - '  &7├─ &f👑 Создатель: &#FFD600{leader}'
+  - '  &7├─ &f👥 Участники: &b{members_count} &fигроков'
+  - '  &7├─ &f💰 Монеты: &a{balance}'
+  - '  &7├─ &f⚔ PvP: &d{pvp_status}'
+  - '  &7└─ &f📍 Точка дома: &#FFD600{base}'
+
+clan-list:
+  - '&a📋 Список всех кланов:'
+  - '{clan_list}'
+  - ''
+
+clan-list-item: '&7  • &f{clan} &7(&a{members_count} &7участников)'
+
+clan-home-list:
+  - '&#FFD600📍 &fТочки дома клана &#FFD600{clan}'
+  - '&#FFD600═════════════════════════'
+  - '{home_list}'
+  - '&#FFD600═════════════════════════'
+
+clan-home-list-entry: '&7  • &f{home}'
+
+clan-top:
+  - ''
+  - '&f🏆 Топ кланов по {type}:'
+  - ''
+  - '&7🥇 1. &f{clan_1} &7- &a{value_1}'
+  - '&7🥈 2. &f{clan_2} &7- &a{value_2}'
+  - '&7🥉 3. &f{clan_3} &7- &a{value_3}'
+  - '&74. &f{clan_4} &7- &a{value_4}'
+  - '&75. &f{clan_5} &7- &a{value_5}'
+  - '&76. &f{clan_6} &7- &a{value_6}'
+  - '&77. &f{clan_7} &7- &a{value_7}'
+  - '&78. &f{clan_8} &7- &a{value_8}'
+  - '&79. &f{clan_9} &7- &a{value_9}'
+  - '&710. &f{clan_10} &7- &a{value_10}'
+  - ''

@@ -1,0 +1,140 @@
+menu-title: '&#FFD600Управление: {player}'
+size: 45
+items:
+  info:
+    item:
+      material: PLAYER_HEAD
+      display-name: '&#FFD600{player}'
+      lore:
+        - '&7Ранг: &#FFD600{rank}'
+        - ''
+        - '&7Нажмите на права ниже чтобы'
+        - '&7включить или выключить их'
+      slot: 4
+    skull: true
+  invite:
+    item:
+      material: GRAY_DYE
+      display-name: '&fПриглашать игроков'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 9
+    permission: invite
+  kick:
+    item:
+      material: GRAY_DYE
+      display-name: '&fКикать игроков'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 10
+    permission: kick
+  sethome:
+    item:
+      material: LIME_DYE
+      display-name: '&fУстанавливать базу'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 11
+    permission: sethome
+  home:
+    item:
+      material: GRAY_DYE
+      display-name: '&fТелепортироваться на базу'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 12
+    permission: home
+  delhome:
+    item:
+      material: GRAY_DYE
+      display-name: '&fУдалять базу'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 13
+    permission: delhome
+  setrank:
+    item:
+      material: GRAY_DYE
+      display-name: '&fИзменять ранги'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 14
+    permission: setrank
+  deposit:
+    item:
+      material: LIME_DYE
+      display-name: '&fПополнять казну'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 15
+    permission: deposit
+  withdraw:
+    item:
+      material: GRAY_DYE
+      display-name: '&fСнимать монеты'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 16
+    permission: withdraw
+  pvp:
+    item:
+      material: GRAY_DYE
+      display-name: '&fУправлять PvP'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 17
+    permission: pvp
+  glow:
+    item:
+      material: GRAY_DYE
+      display-name: '&fУправлять подсветкой'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 18
+    permission: glow
+  upgrade:
+    item:
+      material: GRAY_DYE
+      display-name: '&fПовышать уровень'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 19
+    permission: upgrade
+  rename:
+    item:
+      material: GRAY_DYE
+      display-name: '&fПереименовывать клан'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 20
+    permission: rename
+  shop:
+    item:
+      material: GRAY_DYE
+      display-name: '&fПокупать в магазине'
+      lore:
+        - '&7Нажмите чтобы переключить'
+      slot: 21
+    permission: shop
+  close_button:
+    item:
+      material: ARROW
+      display-name: '&#FFD600Обратно'
+      lore:
+        - '&7Нажмите чтобы вернуться'
+      slot: 40
+    action:
+      type: open_menu
+      value: clan-info
+  decor:
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'
+    slots:
+      - 36
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+      - 44

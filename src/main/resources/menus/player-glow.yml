@@ -1,0 +1,38 @@
+menu-title: '&#FFD600Выберите участника'
+size: 54
+items:
+  close_button:
+    material: ARROW
+    display_name: '&#FFD600«Обратно»'
+    lore:
+      - ''
+      - '&#FFD600▶ &fНажмите, чтобы вернуться'
+      - ''
+    slot: 49
+    action:
+      type: open_menu
+      value: glow
+  dekor:
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'
+    slots:
+      - 45
+      - 46
+      - 47
+      - 48
+      - 50
+      - 51
+      - 52
+      - 53
+
+members:
+  start-slot: 0
+  member-glow:
+    material: PLAYER_HEAD
+    display_name: '&#FFD600{member_name}'
+    lore:
+      - '&7Цвет подсветки: {member_glow_color}'
+      - ''
+      - '&aНажмите, чтобы изменить цвет'
+    action:
+      type: open_member_glow

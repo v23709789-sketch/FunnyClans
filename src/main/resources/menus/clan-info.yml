@@ -1,0 +1,55 @@
+menu-title: '&8Информация о клане'
+size: 45
+items:
+  members:
+    item:
+      material: PLAYER_HEAD
+    start-slot: 9
+    online-status:
+      online: '&aВ сети'
+      offline: '&cНе в сети'
+    lore:
+      - '&7Нажмите, чтобы настроить права'
+  info_paper:
+    item:
+      material: PAPER
+      display-name: '&#FFD600«Информация о Клане»'
+      slot: 4
+      lore:
+        - ''
+        - '&#FFD600▶ &f📊 Информация о клане &f{clan}:'
+        - ''
+        - '  &7├─ &fНазвание: &#FFD600{clan}'
+        - '  &7├─ &f👑 Создатель: &#FFD600{leader}'
+        - '  &7├─ &fУровень: &#FFD600{level}'
+        - '  &7├─ &fОчки: &#FFD600{points}'
+        - '  &7├─ &f👥 Участники: &b{members_count} &fигроков'
+        - '  &7├─ &f💰 Монеты: &a{balance}'
+        - '  &7├─ &f⚔ PvP: &d{pvp_status}'
+        - '  &7└─ &f📍 Точка дома: &#FFD600{base}'
+        - ''
+  close_button:
+    item:
+      material: ARROW
+      display-name: '&#FFD600«Обратно»'
+      lore:
+        - ''
+        - '&#FFD600▶ &fНажмите, чтобы вернуться назад'
+        - ''
+      slot: 40
+    action:
+      type: open_menu
+      value: menu
+  dekor4ik:
+    slots:
+      - 36
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+      - 44
+      - 45
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'

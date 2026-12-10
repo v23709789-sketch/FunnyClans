@@ -1,0 +1,87 @@
+menu-title: '&#FFD600Выберите цвет для {member_name}'
+size: 45
+items:
+  red_glow:
+    material: RED_DYE
+    display_name: '&cКрасный'
+    slot: 19
+    action:
+      type: set_member_glow_color
+      value: RED
+  blue_glow:
+    material: BLUE_DYE
+    display_name: '&9Синий'
+    slot: 20
+    action:
+      type: set_member_glow_color
+      value: BLUE
+  green_glow:
+    material: GREEN_DYE
+    display_name: '&aЗеленый'
+    slot: 21
+    action:
+      type: set_member_glow_color
+      value: GREEN
+  yellow_glow:
+    material: YELLOW_DYE
+    display_name: '&eЖелтый'
+    slot: 22
+    action:
+      type: set_member_glow_color
+      value: YELLOW
+  purple_glow:
+    material: PURPLE_DYE
+    display_name: '&5Фиолетовый'
+    slot: 23
+    action:
+      type: set_member_glow_color
+      value: PURPLE
+  orange_glow:
+    material: ORANGE_DYE
+    display_name: '&6Оранжевый'
+    slot: 24
+    action:
+      type: set_member_glow_color
+      value: ORANGE
+  white_glow:
+    material: WHITE_DYE
+    display_name: '&fБелый'
+    slot: 25
+    action:
+      type: set_member_glow_color
+      value: WHITE
+
+  close_button:
+    material: ARROW
+    display_name: '&#FFD600«Обратно»'
+    lore:
+      - ''
+      - '&#FFD600▶ &fНажмите, чтобы вернуться'
+      - ''
+    slot: 40
+    action:
+      type: open_menu
+      value: player-glow
+
+  dekor:
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 27
+      - 35
+      - 36
+      - 37
+      - 43
+      - 44
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'
+  dekor1:
+    slots:
+      - 18
+      - 26
+    material: CHAIN
+    display_name: '&#FFD600X-Time'

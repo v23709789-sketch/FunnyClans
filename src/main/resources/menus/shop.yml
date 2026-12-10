@@ -1,0 +1,80 @@
+menu-title: '&#FFD600Магазин клана'
+size: 45
+items:
+  shop_info:
+    material: PAPER
+    display_name: '&#FFD600«Магазин Клана»'
+    lore:
+      - ''
+      - '&#FFD600▶ &fПокупайте предметы за поинты клана'
+      - '&7   Здесь вы можете обменять клановые поинты'
+      - '&7   на полезные предметы и улучшения.'
+      - ''
+      - '&fПоинты клана: &#FFD600{gpoints}'
+    slot: 4
+
+  Зелье_Крикуна:
+    slots:
+      - 20
+    material: POTION
+    display_name: '&#DA2222[✦] Зелье Крикуна'
+    lore:
+      - ''
+      - '&9Ночное Зрение II (01:10)'
+      - '&9Водное дыхание (01:40)'
+      - '&9Огнестойкость (02:10)'
+      - '&9Регенерация II (00:40)'
+      - ''
+      - '&fЦена▸ &#FFD60035 &fпоинтов &7| ЛКМ — купить.'
+      - ''
+    action:
+      type: buy_with_requirements
+      price: 35
+      requirements:
+        points_check:
+          type: '>='
+          input: '%funnyclans_gpoints%'
+          output: 35
+      deny_commands:
+        - '[message] &8[&#FFD600X-Time&8] &f| &fУ вас недостаточно &#FFD600поинтов!'
+        - '[sound] ENTITY_VILLAGER_NO 1 1'
+      success_commands:
+        - '[console] ei give %player_name% ЗельеКрикуна 1'
+        - '[message] &8[&#FFD600X-Time&8] &f| &fВы успешно купили &#DA2222[✦] Зелье Крикуна'
+        - '[sound] ENTITY_PLAYER_LEVELUP 1 1'
+        - '[refresh]'
+
+  close_button:
+    material: ARROW
+    display_name: '&#FFD600«Обратно»'
+    lore:
+      - ''
+      - '&#FFD600▶ &fНажмите, чтобы вернуться в меню'
+      - ''
+    slot: 40
+    action:
+      type: open_menu
+      value: menu
+
+  dekor:
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 27
+      - 35
+      - 36
+      - 37
+      - 43
+      - 44
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'
+  dekor1:
+    slots:
+      - 18
+      - 26
+    material: CHAIN
+    display_name: '&#FFD600X-Time'

@@ -1,0 +1,277 @@
+update-interval: 86400
+quests-per-day: 5
+
+quests:
+  break_stone:
+    display_name: '&#FFD600Шахтёр'
+    material: STONE
+    lore:
+      - ''
+      - '&#FFD600▶ &fСломайте {amount} камня'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 100
+    type: break_blocks
+    blocks:
+      - STONE
+      - COBBLESTONE
+      - DEEPSLATE
+      - ANDESITE
+      - DIORITE
+      - GRANITE
+    reward: 50
+  kill_mobs:
+    display_name: '&#FFD600Охотник'
+    material: IRON_SWORD
+    lore:
+      - ''
+      - '&#FFD600▶ &fУбейте {amount} мобов'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 50
+    type: kill_mobs
+    reward: 75
+  fish_items:
+    display_name: '&#FFD600Рыбак'
+    material: FISHING_ROD
+    lore:
+      - ''
+      - '&#FFD600▶ &fПоймайте {amount} рыбы'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 20
+    type: fish_items
+    reward: 60
+  break_wood:
+    display_name: '&#FFD600Лесоруб'
+    material: OAK_LOG
+    lore:
+      - ''
+      - '&#FFD600▶ &fСрубите {amount} брёвен'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 80
+    type: break_blocks
+    blocks:
+      - OAK_LOG
+      - BIRCH_LOG
+      - SPRUCE_LOG
+      - JUNGLE_LOG
+      - ACACIA_LOG
+      - DARK_OAK_LOG
+      - MANGROVE_LOG
+      - CHERRY_LOG
+    reward: 40
+  eat_food:
+    display_name: '&#FFD600Гурман'
+    material: COOKED_BEEF
+    lore:
+      - ''
+      - '&#FFD600▶ &fСъешьте {amount} еды'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 30
+    type: eat_food
+    reward: 35
+  craft_items:
+    display_name: '&#FFD600Ремесленник'
+    material: CRAFTING_TABLE
+    lore:
+      - ''
+      - '&#FFD600▶ &fСкрафтите {amount} предметов'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 20
+    type: craft_items
+    reward: 45
+  kill_players:
+    display_name: '&#FFD600Гладиатор'
+    material: DIAMOND_SWORD
+    lore:
+      - ''
+      - '&#FFD600▶ &fУбейте {amount} игроков'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 5
+    type: kill_players
+    reward: 100
+  breed_animals:
+    display_name: '&#FFD600Фермер'
+    material: WHEAT
+    lore:
+      - ''
+      - '&#FFD600▶ &fРазведите {amount} животных'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 15
+    type: breed_animals
+    reward: 50
+  enchant_items:
+    display_name: '&#FFD600Чародей'
+    material: ENCHANTING_TABLE
+    lore:
+      - ''
+      - '&#FFD600▶ &fЗачаруйте {amount} предметов'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 5
+    type: enchant_items
+    reward: 80
+  mine_ores:
+    display_name: '&#FFD600Старатель'
+    material: DIAMOND_PICKAXE
+    lore:
+      - ''
+      - '&#FFD600▶ &fДобудьте {amount} руд'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 30
+    type: break_blocks
+    blocks:
+      - IRON_ORE
+      - COPPER_ORE
+      - GOLD_ORE
+      - DIAMOND_ORE
+      - EMERALD_ORE
+      - REDSTONE_ORE
+      - LAPIS_ORE
+      - NETHER_GOLD_ORE
+      - NETHER_QUARTZ_ORE
+      - ANCIENT_DEBRIS
+    reward: 70
+  trade_villagers:
+    display_name: '&#FFD600Торговец'
+    material: EMERALD
+    lore:
+      - ''
+      - '&#FFD600▶ &fПоторгуйтесь с жителями {amount} раз'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 10
+    type: trade_villagers
+    reward: 55
+  explore_biomes:
+    display_name: '&#FFD600Путешественник'
+    material: MAP
+    lore:
+      - ''
+      - '&#FFD600▶ &fПосетите {amount} разных биомов'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 5
+    type: explore_biomes
+    reward: 90
+  break_crops:
+    display_name: '&#FFD600Сборщик урожая'
+    material: WHEAT
+    lore:
+      - ''
+      - '&#FFD600▶ &fСоберите {amount} урожая'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 50
+    type: break_blocks
+    blocks:
+      - WHEAT
+      - CARROTS
+      - POTATOES
+      - BEETROOTS
+      - NETHER_WART
+    reward: 30
+  drink_potions:
+    display_name: '&#FFD600Алхимик'
+    material: POTION
+    lore:
+      - ''
+      - '&#FFD600▶ &fВыпейте {amount} зелий'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 10
+    type: drink_potions
+    reward: 40
+  build_blocks:
+    display_name: '&#FFD600Строитель'
+    material: BRICKS
+    lore:
+      - ''
+      - '&#FFD600▶ &fПоставьте {amount} блоков'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 100
+    type: place_blocks
+    reward: 25
+  shear_sheep:
+    display_name: '&#FFD600Пастух'
+    material: SHEARS
+    lore:
+      - ''
+      - '&#FFD600▶ &fПодстригите {amount} овец'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 20
+    type: shear_sheep
+    reward: 30
+  milk_cows:
+    display_name: '&#FFD600Дояр'
+    material: MILK_BUCKET
+    lore:
+      - ''
+      - '&#FFD600▶ &fПодоите {amount} коров'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 15
+    type: milk_cows
+    reward: 30
+  tame_animals:
+    display_name: '&#FFD600Дрессировщик'
+    material: BONE
+    lore:
+      - ''
+      - '&#FFD600▶ &fПриручите {amount} животных'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 3
+    type: tame_animals
+    reward: 65
+  smelt_items:
+    display_name: '&#FFD600Плавильщик'
+    material: FURNACE
+    lore:
+      - ''
+      - '&#FFD600▶ &fПереплавьте {amount} предметов'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 30
+    type: smelt_items
+    reward: 35
+  collect_xp:
+    display_name: '&#FFD600Мудрец'
+    material: EXPERIENCE_BOTTLE
+    lore:
+      - ''
+      - '&#FFD600▶ &fНаберите {amount} уровней опыта'
+      - '&7   Прогресс: &f{progress}&7/{amount}'
+      - ''
+      - '&fНаграда: &#FFD600{reward} &fпоинтов'
+    amount: 10
+    type: collect_xp
+    reward: 45

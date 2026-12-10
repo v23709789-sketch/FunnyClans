@@ -1,0 +1,127 @@
+menu-title: '&8Настройка подсветки брони'
+size: 45
+items:
+  red_glow:
+    item:
+      material: RED_DYE
+      display-name: '&cКрасный'
+      slot: 10
+    action:
+      type: set_glow_color
+      value: RED
+  blue_glow:
+    item:
+      material: BLUE_DYE
+      display-name: '&9Синий'
+      slot: 11
+    action:
+      type: set_glow_color
+      value: BLUE
+  green_glow:
+    item:
+      material: GREEN_DYE
+      display-name: '&aЗеленый'
+      slot: 12
+    action:
+      type: set_glow_color
+      value: GREEN
+  yellow_glow:
+    item:
+      material: YELLOW_DYE
+      display-name: '&eЖелтый'
+      slot: 13
+    action:
+      type: set_glow_color
+      value: YELLOW
+  purple_glow:
+    item:
+      material: PURPLE_DYE
+      display-name: '&5Фиолетовый'
+      slot: 14
+    action:
+      type: set_glow_color
+      value: PURPLE
+  orange_glow:
+    item:
+      material: ORANGE_DYE
+      display-name: '&6Оранжевый'
+      slot: 15
+    action:
+      type: set_glow_color
+      value: ORANGE
+  white_glow:
+    item:
+      material: WHITE_DYE
+      display-name: '&fБелый'
+      slot: 16
+    action:
+      type: set_glow_color
+      value: WHITE
+  black_glow:
+    item:
+      material: BLACK_DYE
+      display-name: '&8Черный'
+      slot: 21
+    action:
+      type: set_glow_color
+      value: BLACK
+  pink_glow:
+    item:
+      material: PINK_DYE
+      display-name: '&dРозовый'
+      slot: 23
+    action:
+      type: set_glow_color
+      value: FUCHSIA
+  toggle_glow:
+    material: LIME_DYE
+    display-name: '&a«Подсветка»'
+    lore:
+      - ''
+      - '&a▶ &fСтатус: {status}'
+      - '&7   Нажмите, чтобы &aвключить'
+      - '&7   или &cвыключить &7подсветку.'
+      - ''
+    slot: 5
+    action:
+      type: toggle_glow
+
+  player_glow_button:
+    item:
+      material: BELL
+      display-name: '&#FFD600«Подсветка участников»'
+      lore:
+        - ''
+        - '&#FFD600▶ &fНажмите, чтобы выбрать'
+        - '&7   индивидуальный цвет для'
+        - '&7   каждого участника клана.'
+        - ''
+      slot: 3
+    action:
+      type: open_menu
+      value: player-glow
+
+  close_button:
+    item:
+      material: ARROW
+      display-name: '&#FFD600«Обратно»'
+      lore:
+        - ''
+        - '&#FFD600▶ &fНажмите, чтобы вернуться назад'
+        - ''
+      slot: 40
+    action:
+      type: open_menu
+      value: menu
+  dekor4ik:
+    slots:
+      - 36
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+      - 44
+    material: YELLOW_STAINED_GLASS_PANE
+    display_name: '&#FFD600X-Time'
